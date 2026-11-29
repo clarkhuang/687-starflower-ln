@@ -1,0 +1,254 @@
+{
+ "textures": {
+  "wood_floor": {
+   "res": "2k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "wool_boucle": {
+   "res": "1k",
+   "maps": [
+    "nor",
+    "arm"
+   ]
+  },
+  "painted_plaster_wall": {
+   "res": "1k",
+   "maps": [
+    "nor",
+    "arm"
+   ]
+  },
+  "fabric_leather_02": {
+   "res": "1k",
+   "maps": [
+    "nor",
+    "arm"
+   ]
+  },
+  "leather_white": {
+   "res": "1k",
+   "maps": [
+    "nor",
+    "arm"
+   ]
+  },
+  "poly_wool_herringbone": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "cotton_jersey": {
+   "res": "1k",
+   "maps": [
+    "nor",
+    "arm"
+   ]
+  },
+  "rough_linen": {
+   "res": "1k",
+   "maps": [
+    "nor",
+    "arm"
+   ]
+  },
+  "velour_velvet": {
+   "res": "1k",
+   "maps": [
+    "nor",
+    "arm"
+   ]
+  },
+  "walnut_veneer": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "oak_veneer_01": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "black_oak_veneer": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "fine_grained_wood": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "wood_table_001": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "concrete_floor_02": {
+   "res": "2k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "rubber_tiles": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "hinoki_planks": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "brown_planks_03": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "grey_roof_01": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "leafy_grass": {
+   "res": "2k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "forest_leaves_02": {
+   "res": "2k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "stony_dirt_path": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "asphalt_02": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "concrete_pavement": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "marble_01": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "long_white_tiles": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "plywood": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "pine_bark": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "bark_brown_02": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  },
+  "metal_plate": {
+   "res": "1k",
+   "maps": [
+    "nor",
+    "arm"
+   ]
+  },
+  "white_plaster_02": {
+   "res": "1k",
+   "maps": [
+    "nor",
+    "arm"
+   ]
+  },
+  "raw_plank_wall": {
+   "res": "1k",
+   "maps": [
+    "diff",
+    "nor",
+    "arm"
+   ]
+  }
+ },
+ "hdri": {
+  "kloofendal_48d_partly_cloudy_puresky": "assets/hdri/kloofendal_48d_partly_cloudy_puresky_2k.hdr"
+ }
+}
